@@ -1,9 +1,9 @@
 // Centralized Instagram store configuration — edit your IG username & link here
 export const STORE_CONFIG = {
-  brandName: 'JB IP',
-  igHandle: '@jb.ip.store',
-  igUrl: 'https://www.instagram.com/', // Ganti dengan link profil IG Anda, misal: https://www.instagram.com/username_anda/
-  location: 'Indonesia',
+  brandName: 'iPhoneku Madiun',
+  igHandle: '@iphoneku.madiun',
+  igUrl: 'https://www.instagram.com/iphoneku.madiun?jplx=Nm1qb2RoZXJjc3J6',
+  location: 'Madiun, Indonesia',
 };
 
 // Filtered iPhone-only catalog (10 verified units from uploaded photos)

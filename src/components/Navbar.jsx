@@ -16,10 +16,12 @@ export default function Navbar({ lang, onToggleLang, t }) {
     <header className="sticky top-0 z-50 border-b border-white/10 bg-black/75 backdrop-blur-xl">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:px-6">
         {/* Brand */}
-        <a href="#" className="flex items-center gap-2 text-sm font-semibold tracking-tight text-white">
-          <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-white/10 text-xs font-bold text-white ring-1 ring-white/15">
-            JB
-          </span>
+        <a href="#" className="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-white">
+          <img
+            src="/favicon.svg"
+            alt="JBIP Logo"
+            className="h-7 w-7 rounded-full ring-1 ring-white/15"
+          />
           <span>{STORE_CONFIG.brandName}</span>
         </a>
 

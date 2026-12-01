@@ -1,8 +1,9 @@
 // Centralized Instagram store configuration — edit your IG username & link here
 export const STORE_CONFIG = {
-  brandName: 'iPhoneku Madiun',
-  igHandle: '@iphoneku.madiun',
-  igUrl: 'https://www.instagram.com/iphoneku.madiun?jplx=Nm1qb2RoZXJjc3J6',
+  brandName: 'JBIP Store',
+  igHandle: '@taufik_gadget25',
+  igUrl: 'https://www.instagram.com/taufik_gadget25?hvrq=bnBzcGhzMHN5azgx',
+  resellerOf: '@taufik_gadget25',
   location: 'Madiun, Indonesia',
 };
 

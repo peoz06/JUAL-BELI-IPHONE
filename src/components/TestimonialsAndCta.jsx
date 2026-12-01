@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram, Star } from 'lucide-react';
+import { ArrowUpRight, BadgeCheck, Instagram, Star } from 'lucide-react';
 import { STORE_CONFIG } from '../data/iphones';
 
 export default function TestimonialsAndCta({ t }) {
@@ -49,10 +49,11 @@ export default function TestimonialsAndCta({ t }) {
           className="pointer-events-none absolute top-1/2 left-1/2 h-[380px] w-[640px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(220,39,67,0.16)_0%,rgba(0,113,227,0.12)_45%,transparent_70%)] blur-2xl"
         />
         <div className="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
-          <p className="text-[11px] font-semibold tracking-widest text-[#86868b]">
-            {t.finalCta.eyebrow}
-          </p>
-          <h2 className="titanium-text mt-3 text-4xl font-extrabold tracking-tight sm:text-6xl">
+          <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-[11px] font-semibold tracking-wider text-[#d2d2d7]">
+            <BadgeCheck className="h-3.5 w-3.5 text-[#2997ff]" />
+            <span>{t.finalCta.eyebrow}</span>
+          </div>
+          <h2 className="titanium-text mt-4 text-4xl font-extrabold tracking-tight sm:text-6xl">
             {t.finalCta.title}
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[#a1a1a6] sm:text-base">

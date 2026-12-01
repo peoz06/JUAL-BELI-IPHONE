@@ -8,7 +8,7 @@ export const TRANSLATIONS = {
       orderIg: 'Beli di IG',
     },
     hero: {
-      eyebrow: 'Stok Kurasi Instagram • iBox Resmi & Nominus',
+      eyebrow: 'Reseller Resmi @taufik_gadget25 • iBox Resmi & Nominus',
       titleTop: 'iPhone Pilihan.',
       titleMain: 'Titanium Class.',
       subtitle:
@@ -93,16 +93,16 @@ export const TRANSLATIONS = {
       ],
     },
     finalCta: {
-      eyebrow: 'STOK TERBATAS • UPDATE SETIAP HARI',
+      eyebrow: 'PARTNER & RESELLER RESMI @TAUFIK_GADGET25',
       title: 'Siap upgrade iPhone?',
       subtitle:
-        'Langsung kunjungi Instagram resmi kami untuk cek video detail unit, tanya stok terbaru, atau langsung DM untuk booking sebelum kehabisan.',
-      button: 'Beli Sekarang di Instagram',
-      note: 'Klik tombol di atas untuk langsung menuju halaman Instagram kami.',
+        'Kami merupakan reseller resmi dari @taufik_gadget25. Langsung kunjungi Instagram @taufik_gadget25 untuk cek video detail unit, tanya stok terbaru, atau langsung DM untuk booking sebelum kehabisan.',
+      button: 'Beli via @taufik_gadget25',
+      note: 'Klik tombol di atas untuk langsung menuju halaman Instagram @taufik_gadget25.',
     },
     footer: {
-      copy: 'Seluruh hak cipta dilindungi. Tugas Promosi Landing Page & Instagram.',
-      igLink: 'Instagram Resmi',
+      copy: 'Seluruh hak cipta dilindungi. Reseller Resmi @taufik_gadget25.',
+      igLink: 'Instagram @taufik_gadget25',
     },
   },
   en: {
@@ -114,7 +114,7 @@ export const TRANSLATIONS = {
       orderIg: 'Buy on IG',
     },
     hero: {
-      eyebrow: 'Curated Instagram Stock • Official iBox & No Defects',
+      eyebrow: 'Official Reseller of @taufik_gadget25 • Official iBox & No Defects',
       titleTop: 'Curated iPhone.',
       titleMain: 'Titanium Class.',
       subtitle:
@@ -199,16 +199,16 @@ export const TRANSLATIONS = {
       ],
     },
     finalCta: {
-      eyebrow: 'LIMITED STOCK • UPDATED DAILY',
+      eyebrow: 'OFFICIAL RESELLER OF @TAUFIK_GADGET25',
       title: 'Ready to upgrade?',
       subtitle:
-        'Head over to our official Instagram to watch detailed unit videos, check daily arrivals, or DM us directly to claim your iPhone.',
-      button: 'Buy Now on Instagram',
-      note: 'Click the button above to go directly to our Instagram page.',
+        'We are an official reseller of @taufik_gadget25. Head over to @taufik_gadget25 on Instagram to watch detailed unit videos, check daily arrivals, or DM directly to claim your iPhone.',
+      button: 'Buy via @taufik_gadget25',
+      note: 'Click the button above to go directly to @taufik_gadget25 on Instagram.',
     },
     footer: {
-      copy: 'All rights reserved. iPhone Store Landing Page & Instagram Promotion.',
-      igLink: 'Official Instagram',
+      copy: 'All rights reserved. Official Reseller of @taufik_gadget25.',
+      igLink: 'Instagram @taufik_gadget25',
     },
   },
 };
